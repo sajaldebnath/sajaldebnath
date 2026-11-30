@@ -4,8 +4,8 @@
 
 I design private cloud and platform architecture — VMware Cloud Foundation,
 Kubernetes, and now the AI infrastructure that runs on top of them.
-VCDX-CMA #296 · Author of *Mastering PowerCLI* (Packt) · 2 granted US patents ·
-vExpert 2016–2025 · CTO Ambassador 2018–2023
+VCDX-Architect #296 · Author of *Mastering PowerCLI* (Packt) · 2 granted US patents ·
+vExpert 2016–2026 · CTO Ambassador 2018–2023
 
 📝 Writing: [sajaldebnath.com](https://sajaldebnath.com) — deep, tested posts,
 not summaries. Current series: **Kubernetes Internals for VMware Architects**.
