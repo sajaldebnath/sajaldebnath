@@ -4,7 +4,7 @@
 
 I design private cloud and platform architecture — VMware Cloud Foundation,
 Kubernetes, and now the AI infrastructure that runs on top of them.
-VCDX-Architect #296 · Author of *Mastering PowerCLI* (Packt) · 2 granted US patents ·
+VCDX-Architect #296 · VCF–VKS certified · Author of *Mastering PowerCLI* (Packt) · 2 granted US patents ·
 vExpert 2016–2026 · CTO Ambassador 2018–2023
 
 📝 Writing: [sajaldebnath.com](https://sajaldebnath.com) — deep, tested posts,
@@ -12,10 +12,11 @@ not summaries. Current series: **Kubernetes Internals for VMware Architects**.
 
 ## Current focus (2027)
 
-- **Kubernetes internals.** My day job already covers VKS, TKGI and
-  OpenShift-as-a-Service. I am now learning the upstream side in depth:
-  kubeadm, etcd, the scheduler, kubelet, and how clusters break and get fixed.
-  CKA, target Feb 27, 2027.
+- **Kubernetes internals.** My day job covers VKS (VCF–VKS certified), TKGI
+  and OpenShift-as-a-Service. I am now working on a series on upstream
+  Kubernetes internals — kubeadm, etcd, the scheduler, kubelet, and how
+  clusters break and get fixed — and working towards the CKA, target
+  Feb 27, 2027.
 - **AI infrastructure.** Building on VMware Private AI work and AI/ML
   programmes at IISc and BITS Pilani: training and evaluating models, and
   serving them on Kubernetes with vLLM, measured on latency and cost per token.
